@@ -1,57 +1,83 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,100:6366f1&height=180&section=header&text=Krishna%20Agarwal&fontSize=50&fontColor=ffffff&animation=fadeIn" width="100%"/>
-</div>
-
-# Krishna Agarwal
-
 <div align="right">
-  <img src="https://komarev.com/ghpvc/?username=krishna2720-portfolio&color=06b6d4&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=krishna2720&color=06b6d4&style=for-the-badge&label=PROFILE+VIEWS" alt="views" />
 </div>
 
-🌐 **Portfolio:** [krishnadev2720.vercel.app](https://krishnadev2720.vercel.app/)  
-📞 **Phone:** +91 7455930282 | 📧 **Email:** [krishna.125766@gmail.com](mailto:krishna.125766@gmail.com)  
-💼 [LinkedIn](https://www.linkedin.com/in/krishna-agarwal-a6a518321/) | 🐙 [GitHub](https://github.com/krishna2720) | ⚡ [LeetCode](https://leetcode.com/u/krishagarw819/) | 🎯 [GFG](https://www.geeksforgeeks.org/profile/krishnad6an?tab=overview) | 💻 [Codeforces](https://codeforces.com/profile/krishna.125766)
+# krishna.init()
+
+> *Building at the intersection of Agentic AI, RAG Architectures, MERN Stack, and System Design.*
 
 ---
 
-### ABOUT ME
-Software Engineer skilled in C++ Data Structures & Algorithms (DSA), Full-Stack MERN development, and scalable backend architectures using REST APIs and Redis caching, with expertise in modern AI integrations.
+### 🌐 PORTFOLIO & CONTACT
+- 🌐 **Portfolio Website:** [krishnadev2720.vercel.app](https://krishnadev2720.vercel.app/)
+- 📧 **Email:** [krishna.125766@gmail.com](mailto:krishna.125766@gmail.com)
+- 📞 **Phone:** +91 7455930282
+- 💼 **LinkedIn:** [linkedin.com/in/krishna-agarwal-a6a518321](https://www.linkedin.com/in/krishna-agarwal-a6a518321/)
+- 📊 **Codolio:** [codolio.com/profile/krish_27](https://codolio.com/profile/krish_27)
+- ⚡ **LeetCode:** [leetcode.com/u/krishagarw819](https://leetcode.com/u/krishagarw819/)
 
 ---
 
-### CORE IMPACT & ACHIEVEMENTS
-- **1800+ Total DSA Solved:** Solved **950+ problems on LeetCode** (Peak Rating: **1874**, Knight), **600+ problems on GeeksforGeeks** (Institute Rank **30**), and **Pupil** on Codeforces (Rating: **1223**).
-- **IEEE Research Author:** Research paper accepted at the **16th International Conference on Contemporary Computing (IC3 2026)**.
-- **Leadership:** Served as Coordinator at the **Training & Placement Cell (TNP)**, JIIT Noida, managing placement drives and student operations.
+### ⚡ What I Actually Build
+
+#### 🤖 Agentic AI & RAG Engineering
+- **RAG Pipelines** — Document chunking, vector embedding generation, similarity search, and hallucination reduction via verified contexts
+- **Vector Infrastructure** — Pinecone, Qdrant, hybrid keyword/semantic search, and retrieval caching
+- **Agentic Basics & Workflows** — Dynamic JSON Schema tool/function calling, system prompt chaining, and real-time response streaming
+- **Full AI System Stack:** `User Query → Chunking / Embeddings → Vector DB (Pinecone/Qdrant) → RAG Context → LLM Orchestration → Response`
+
+#### 🚀 MERN Stack & Backend Engineering
+- **Production REST APIs** — Designed 34+ high-concurrency endpoints with `Node.js`, `Express.js`, and `MongoDB`
+- **Frontend Applications** — Modern responsive UIs using `React` and `Tailwind CSS`
+
+#### 🏗️ System Design & Distributed Backends
+- **Distributed Caching & Escalation** — Redis caching, TTL expiration handling, and dynamic JSON-driven rule engines
+- **Security & Authorization** — Dual-token JWT authentication, refresh token rotation, and fine-grained RBAC
 
 ---
 
-### FEATURED PROJECTS
+### 🛠 Tech Stack
 
-#### 🛠️ [Project Management Platform](https://project-management-platform-jade-ten.vercel.app/login) | *Node.js, Express.js, MongoDB, JWT, React* | [GitHub](https://github.com/krishna2720/Project-management-platform) | [Live Demo](https://project-management-platform-jade-ten.vercel.app/login)
-- Engineered a collaborative workspace designing **34+ RESTful APIs** using Node.js, Express.js, and MongoDB in an MVC architecture.
-- Implemented secure authentication with **JWT**, refresh token rotation, email verification, and **Role-Based Access Control (RBAC)**.
-- Integrated **Google Gemini API** for automated subtask generation on backend routes to streamline workflow execution.
+#### Languages & Core
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 
-#### 🚨 [Intelligent Alert Escalation & Resolution System](https://intelligent-alert-escalation-system.vercel.app/) | *Node.js, Express.js, MongoDB, Redis, React* | [GitHub](https://github.com/krishna2720/intelligent-alert-escalation-system) | [Live Demo](https://intelligent-alert-escalation-system.vercel.app/)
-- Built a centralized fleet-monitoring alert platform using Node.js, Express.js, and MongoDB for overspeeding and compliance events.
-- Implemented a **dynamic JSON-based rule engine** and **idempotent background workers** for automated alert escalation and closures.
-- Integrated **Redis caching** to optimize real-time data retrieval for operational analytics dashboards.
+#### AI & Vector Infra
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-8A2BE2?style=for-the-badge)
+![RAG Pipelines](https://img.shields.io/badge/RAG_Pipelines-008080?style=for-the-badge)
+![Pinecone](https://img.shields.io/badge/Pinecone-131415?style=for-the-badge)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC143C?style=for-the-badge)
 
-#### 🤖 [NexusChat: Conversational AI Assistant](https://github.com/krishna2720/NexusChat) | *Python, Gemini API, JSON Schema Tool Calling* | [GitHub](https://github.com/krishna2720/NexusChat)
-- Built a multi-turn conversational AI framework in Python with stateful chat history management and prompt engineering.
-- Developed **multi-step chained tool calling** pipelines using JSON Schema for dynamic function execution based on user queries.
+#### MERN & Database Stack
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+#### Tools & Deployment
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 ---
 
-### EDUCATION & SKILLS
+### 🏆 Competitive Programming Metrics
+- **1800+ Total Problems Solved** across competitive coding platforms
+- **LeetCode Knight** — Peak Rating: **1874** (950+ Problems Solved)
+- **GeeksforGeeks** — Institute Rank **30** (600+ Problems Solved)
+- **Codeforces** — **Pupil** Rank (Peak Rating: 1223)
+- **IEEE IC3 2026** — Published Research Author
 
-| Program | Institute | CGPA / % | Year |
-| :--- | :--- | :---: | :---: |
-| **B.Tech (CSE)** | Jaypee Institute of Information Technology (JIIT), Noida | **8.03 / 10** | 2027 |
-| **Class XII (CBSE)** | Priyanka Modern Sr. Sec. School, Dhampur | **95.3%** | 2022 |
-| **Class X (CBSE)** | Priyanka Modern Sr. Sec. School, Dhampur | **89.2%** | 2020 |
+---
 
-- **Languages:** C++, Python, JavaScript, SQL, C
-- **Developer Stack:** Node.js, Express.js, React.js, Redis, MongoDB, REST APIs, Git, Linux
-- **Coursework:** Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks
+### 📫 Hit Me Up
+- **Portfolio:** [krishnadev2720.vercel.app](https://krishnadev2720.vercel.app/)
+- **Email:** [krishna.125766@gmail.com](mailto:krishna.125766@gmail.com)
+- **Phone:** +91 7455930282
+- **LinkedIn:** [linkedin.com/in/krishna-agarwal-a6a518321](https://www.linkedin.com/in/krishna-agarwal-a6a518321/)
